@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T04:07:44.551261+00:00",
+  "updated": "2026-12-08T22:13:51.515779+00:00",
   "teams": {
     "pistons": {
       "record": "14-8",
@@ -668,15 +668,15 @@
           "stats": [
             {
               "label": "Games Played",
-              "value": "30"
+              "value": "31"
             },
             {
               "label": "Time On Ice",
-              "value": "10744:05"
+              "value": "11097:34"
             },
             {
               "label": "Time On Ice Per Game",
-              "value": "358:08"
+              "value": "357:59"
             },
             {
               "label": "Plus/Minus Rating",
@@ -688,7 +688,7 @@
             },
             {
               "label": "Shifts",
-              "value": "10666"
+              "value": "11045"
             },
             {
               "label": "Losses",
@@ -696,23 +696,23 @@
             },
             {
               "label": "Wins",
-              "value": "22"
+              "value": "23"
             },
             {
               "label": "Goals",
-              "value": "116"
+              "value": "125"
             },
             {
               "label": "Assists",
-              "value": "186"
+              "value": "203"
             },
             {
               "label": "Faceoffs Won",
-              "value": "810"
+              "value": "840"
             },
             {
               "label": "Faceoffs Lost",
-              "value": "842"
+              "value": "878"
             },
             {
               "label": "Game-Winning Goals",
@@ -720,15 +720,15 @@
             },
             {
               "label": "Points",
-              "value": "302"
+              "value": "328"
             },
             {
               "label": "Power Play Goals",
-              "value": "20"
+              "value": "21"
             },
             {
               "label": "Power Play Assists",
-              "value": "40"
+              "value": "42"
             },
             {
               "label": "Short Handed Goals",
@@ -740,7 +740,7 @@
             },
             {
               "label": "Shots",
-              "value": "970"
+              "value": "1010"
             },
             {
               "label": "Shootout Attempts",
@@ -756,31 +756,31 @@
             },
             {
               "label": "Shooting Percentage",
-              "value": "12.0"
+              "value": "12.4"
             },
             {
               "label": "Faceoff Win Percent",
-              "value": "49.0"
+              "value": "48.9"
             },
             {
               "label": "Goals Against Average",
-              "value": "2.93"
+              "value": "2.90"
             },
             {
               "label": "Saves",
-              "value": "695"
+              "value": "717"
             },
             {
               "label": "Save Percentage",
-              "value": ".891"
+              "value": ".892"
             },
             {
               "label": "Goals Against",
-              "value": "88"
+              "value": "90"
             },
             {
               "label": "Shots Against",
-              "value": "783"
+              "value": "807"
             },
             {
               "label": "Overtime Losses",
@@ -800,7 +800,7 @@
             },
             {
               "label": "Penalty Minutes",
-              "value": "186"
+              "value": "194"
             }
           ]
         }
