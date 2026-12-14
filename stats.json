@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-13T05:53:38.786195+00:00",
+  "updated": "2026-12-14T02:21:31.375495+00:00",
   "teams": {
     "pistons": {
-      "record": "15-8",
+      "record": "15-9",
       "standing": "1st in Central Division",
       "stats": [
         {
@@ -213,28 +213,17 @@
         }
       ],
       "last_game": {
-        "date": "2026-12-11T00:00Z",
-        "opponent": "76ers",
-        "opponent_location": "Philadelphia",
-        "opponent_id": "20",
+        "date": "2026-12-13T22:00Z",
+        "opponent": "Pacers",
+        "opponent_location": "Indiana",
+        "opponent_id": "11",
         "home": false,
-        "my_score": "110",
-        "opp_score": "93",
-        "won": true,
-        "channels": ""
+        "my_score": "108",
+        "opp_score": "122",
+        "won": false,
+        "channels": "DAZN IND"
       },
       "next_games": [
-        {
-          "date": "2026-12-13T22:00Z",
-          "opponent": "Pacers",
-          "opponent_location": "Indiana",
-          "opponent_id": "11",
-          "home": false,
-          "my_score": "",
-          "opp_score": "",
-          "won": false,
-          "channels": "DAZN IND"
-        },
         {
           "date": "2026-12-15T00:00Z",
           "opponent": "Nets",
@@ -256,28 +245,39 @@
           "opp_score": "",
           "won": false,
           "channels": "Suns Live, Arizona's Family 3TV"
+        },
+        {
+          "date": "2026-12-19T00:30Z",
+          "opponent": "Cavaliers",
+          "opponent_location": "Cleveland",
+          "opponent_id": "5",
+          "home": true,
+          "my_score": "",
+          "opp_score": "",
+          "won": false,
+          "channels": ""
         }
       ],
       "matchup": {
         "opponent": {
-          "record": "9-15",
-          "standing": "4th in Central Division",
+          "record": "8-16",
+          "standing": "5th in Atlantic Division",
           "stats": [
             {
               "label": "Rebounds Per Game",
-              "value": "42.8"
+              "value": "41.5"
             },
             {
               "label": "Assist To Turnover Ratio",
-              "value": "2.1"
+              "value": "1.5"
             },
             {
               "label": "Fouls Per Game",
-              "value": "19.3"
+              "value": "24.6"
             },
             {
               "label": "Games Played",
-              "value": "24"
+              "value": "23"
             },
             {
               "label": "Games Started",
@@ -293,159 +293,159 @@
             },
             {
               "label": "Rebounds",
-              "value": "1028"
+              "value": "955"
             },
             {
               "label": "Rebounds",
-              "value": "1028"
+              "value": "955"
             },
             {
               "label": "Free Throw Percentage",
-              "value": "77.1"
+              "value": "77.2"
             },
             {
               "label": "3-Point Field Goal Percentage",
-              "value": "34.0"
+              "value": "36.7"
             },
             {
               "label": "Average Field Goals Made",
-              "value": "41.3"
+              "value": "38.3"
             },
             {
               "label": "Average Field Goals Attempted",
-              "value": "87.8"
+              "value": "83.9"
             },
             {
               "label": "Average 3-Point Field Goals Made",
-              "value": "12.0"
+              "value": "14.9"
             },
             {
               "label": "Average 3-Point Field Goals Attempted",
-              "value": "35.2"
+              "value": "40.5"
             },
             {
               "label": "Average Free Throws Made",
-              "value": "18.3"
+              "value": "19.7"
             },
             {
               "label": "Average Free Throws Attempted",
-              "value": "23.8"
+              "value": "25.6"
             },
             {
               "label": "Points Per Game",
-              "value": "113.0"
+              "value": "111.3"
             },
             {
               "label": "Offensive Rebounds Per Game",
-              "value": "10.3"
+              "value": "11.1"
             },
             {
               "label": "Assists Per Game",
-              "value": "27.8"
+              "value": "25.2"
             },
             {
               "label": "Turnovers Per Game",
-              "value": "13.2"
+              "value": "16.5"
             },
             {
               "label": "2-Point Field Goal Percentage",
-              "value": "55.8"
+              "value": "54.1"
             },
             {
               "label": "Scoring Efficiency",
-              "value": "1.286"
+              "value": "1.327"
             },
             {
               "label": "Shooting Efficiency",
-              "value": "0.54"
+              "value": "0.55"
             },
             {
               "label": "Field Goal Percentage",
-              "value": "47.1"
+              "value": "45.7"
             },
             {
               "label": "2-Point Field Goals Made",
-              "value": "705.0"
+              "value": "540.0"
             },
             {
               "label": "2-Point Field Goals Attempted",
-              "value": "1263.0"
+              "value": "998.0"
             },
             {
               "label": "Points",
-              "value": "2711"
+              "value": "2560"
             },
             {
               "label": "Offensive Rebounds",
-              "value": "247"
+              "value": "256"
             },
             {
               "label": "Assists",
-              "value": "667"
+              "value": "580"
             },
             {
               "label": "Turnovers",
-              "value": "317"
+              "value": "380"
             },
             {
               "label": "Field Goals Made",
-              "value": "992"
+              "value": "882"
             },
             {
               "label": "Field Goals Attempted",
-              "value": "2108"
+              "value": "1929"
             },
             {
               "label": "Free Throws Made",
-              "value": "440"
+              "value": "454"
             },
             {
               "label": "Free Throws Attempted",
-              "value": "571"
+              "value": "588"
             },
             {
               "label": "3-Point Field Goals Made",
-              "value": "287"
+              "value": "342"
             },
             {
               "label": "3-Point Field Goals Attempted",
-              "value": "845"
+              "value": "931"
             },
             {
               "label": "3-Point Field Goal Percentage",
-              "value": "34.0"
+              "value": "36.7"
             },
             {
               "label": "2-Point Field Goals Made per Game",
-              "value": "29.4"
+              "value": "23.5"
             },
             {
               "label": "2-Point Field Goals Attempted per Game",
-              "value": "52.6"
+              "value": "43.4"
             },
             {
               "label": "Defensive Rebounds Per Game",
-              "value": "32.5"
+              "value": "30.4"
             },
             {
               "label": "Blocks Per Game",
-              "value": "4.3"
+              "value": "4.4"
             },
             {
               "label": "Steals Per Game",
-              "value": "7.6"
+              "value": "8.3"
             },
             {
               "label": "Defensive Rebounds",
-              "value": "781"
+              "value": "699"
             },
             {
               "label": "Steals",
-              "value": "183"
+              "value": "190"
             },
             {
               "label": "Blocks",
-              "value": "104"
+              "value": "101"
             }
           ]
         }
@@ -458,15 +458,15 @@
       "stats": [
         {
           "label": "Games Played",
-          "value": "31"
+          "value": "32"
         },
         {
           "label": "Time On Ice",
-          "value": "11106:01"
+          "value": "11484:01"
         },
         {
           "label": "Time On Ice Per Game",
-          "value": "358:15"
+          "value": "358:52"
         },
         {
           "label": "Plus/Minus Rating",
@@ -478,7 +478,7 @@
         },
         {
           "label": "Shifts",
-          "value": "11676"
+          "value": "12043"
         },
         {
           "label": "Losses",
@@ -490,19 +490,19 @@
         },
         {
           "label": "Goals",
-          "value": "76"
+          "value": "80"
         },
         {
           "label": "Assists",
-          "value": "129"
+          "value": "137"
         },
         {
           "label": "Faceoffs Won",
-          "value": "835"
+          "value": "865"
         },
         {
           "label": "Faceoffs Lost",
-          "value": "879"
+          "value": "906"
         },
         {
           "label": "Game-Winning Goals",
@@ -510,7 +510,7 @@
         },
         {
           "label": "Points",
-          "value": "205"
+          "value": "217"
         },
         {
           "label": "Power Play Goals",
@@ -530,11 +530,11 @@
         },
         {
           "label": "Shots",
-          "value": "871"
+          "value": "910"
         },
         {
           "label": "Shootout Attempts",
-          "value": "15"
+          "value": "18"
         },
         {
           "label": "Shootout Goals",
@@ -542,55 +542,55 @@
         },
         {
           "label": "Shootout Shot Percentage",
-          "value": "20.0"
+          "value": "16.7"
         },
         {
           "label": "Shooting Percentage",
-          "value": "8.7"
+          "value": "8.8"
         },
         {
           "label": "Faceoff Win Percent",
-          "value": "48.7"
+          "value": "48.8"
         },
         {
           "label": "Goals Against Average",
-          "value": "3.16"
+          "value": "3.19"
         },
         {
           "label": "Saves",
-          "value": "683"
+          "value": "698"
         },
         {
           "label": "Save Percentage",
-          "value": ".880"
+          "value": ".878"
         },
         {
           "label": "Goals Against",
-          "value": "98"
+          "value": "102"
         },
         {
           "label": "Shots Against",
-          "value": "781"
+          "value": "800"
         },
         {
           "label": "Overtime Losses",
-          "value": "4"
+          "value": "5"
         },
         {
           "label": "Shootout Saves",
-          "value": "13"
+          "value": "14"
         },
         {
           "label": "Shootout Shots Against",
-          "value": "16"
+          "value": "18"
         },
         {
           "label": "Shootout Save Percentage",
-          "value": ".813"
+          "value": ".778"
         },
         {
           "label": "Penalty Minutes",
-          "value": "233"
+          "value": "239"
         }
       ],
       "leaders": [
@@ -668,15 +668,15 @@
           "stats": [
             {
               "label": "Games Played",
-              "value": "29"
+              "value": "30"
             },
             {
               "label": "Time On Ice",
-              "value": "10355:44"
+              "value": "10713:44"
             },
             {
               "label": "Time On Ice Per Game",
-              "value": "357:05"
+              "value": "357:07"
             },
             {
               "label": "Plus/Minus Rating",
@@ -688,11 +688,11 @@
             },
             {
               "label": "Shifts",
-              "value": "10854"
+              "value": "11237"
             },
             {
               "label": "Losses",
-              "value": "14"
+              "value": "15"
             },
             {
               "label": "Wins",
@@ -700,19 +700,19 @@
             },
             {
               "label": "Goals",
-              "value": "87"
+              "value": "89"
             },
             {
               "label": "Assists",
-              "value": "146"
+              "value": "150"
             },
             {
               "label": "Faceoffs Won",
-              "value": "843"
+              "value": "863"
             },
             {
               "label": "Faceoffs Lost",
-              "value": "855"
+              "value": "877"
             },
             {
               "label": "Game-Winning Goals",
@@ -720,15 +720,15 @@
             },
             {
               "label": "Points",
-              "value": "233"
+              "value": "239"
             },
             {
               "label": "Power Play Goals",
-              "value": "21"
+              "value": "22"
             },
             {
               "label": "Power Play Assists",
-              "value": "38"
+              "value": "40"
             },
             {
               "label": "Short Handed Goals",
@@ -740,7 +740,7 @@
             },
             {
               "label": "Shots",
-              "value": "798"
+              "value": "823"
             },
             {
               "label": "Shootout Attempts",
@@ -756,7 +756,7 @@
             },
             {
               "label": "Shooting Percentage",
-              "value": "10.9"
+              "value": "10.8"
             },
             {
               "label": "Faceoff Win Percent",
@@ -764,11 +764,11 @@
             },
             {
               "label": "Goals Against Average",
-              "value": "3.28"
+              "value": "3.27"
             },
             {
               "label": "Saves",
-              "value": "722"
+              "value": "751"
             },
             {
               "label": "Save Percentage",
@@ -776,11 +776,11 @@
             },
             {
               "label": "Goals Against",
-              "value": "95"
+              "value": "98"
             },
             {
               "label": "Shots Against",
-              "value": "817"
+              "value": "849"
             },
             {
               "label": "Overtime Losses",
@@ -800,7 +800,7 @@
             },
             {
               "label": "Penalty Minutes",
-              "value": "345"
+              "value": "357"
             }
           ]
         }
@@ -808,8 +808,8 @@
       "logo": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/det.png"
     },
     "lions": {
-      "record": "9-3",
-      "standing": "6th in National Football Conference",
+      "record": "10-3",
+      "standing": "5th in National Football Conference",
       "stats": [
         {
           "label": "Completion Percentage",
@@ -1155,28 +1155,17 @@
         }
       ],
       "last_game": {
-        "date": "2026-12-06T18:00Z",
-        "opponent": "Falcons",
-        "opponent_location": "Atlanta",
-        "opponent_id": "1",
-        "home": false,
-        "my_score": "20",
-        "opp_score": "12",
+        "date": "2026-12-13T18:00Z",
+        "opponent": "Titans",
+        "opponent_location": "Tennessee",
+        "opponent_id": "10",
+        "home": true,
+        "my_score": "31",
+        "opp_score": "24",
         "won": true,
-        "channels": "CBS"
+        "channels": "Fox"
       },
       "next_games": [
-        {
-          "date": "2026-12-13T18:00Z",
-          "opponent": "Titans",
-          "opponent_location": "Tennessee",
-          "opponent_id": "10",
-          "home": true,
-          "my_score": "",
-          "opp_score": "",
-          "won": false,
-          "channels": "Fox"
-        },
         {
           "date": "2026-12-21T01:20Z",
           "opponent": "Vikings",
@@ -1198,48 +1187,59 @@
           "opp_score": "",
           "won": false,
           "channels": "ESPN, ABC"
+        },
+        {
+          "date": "2027-01-03T21:25Z",
+          "opponent": "Bears",
+          "opponent_location": "Chicago",
+          "opponent_id": "3",
+          "home": false,
+          "my_score": "",
+          "opp_score": "",
+          "won": false,
+          "channels": "Fox"
         }
       ],
       "matchup": {
         "opponent": {
-          "record": "2-10",
-          "standing": "14th in American Football Conference",
+          "record": "10-3",
+          "standing": "5th in National Football Conference",
           "stats": [
             {
               "label": "Completion Percentage",
-              "value": "66.1"
+              "value": "63.2"
             },
             {
               "label": "Completions",
-              "value": "250"
+              "value": "258"
             },
             {
               "label": "Interception Percentage",
-              "value": "1.60"
+              "value": "2.70"
             },
             {
               "label": "Interceptions",
-              "value": "6"
+              "value": "11"
             },
             {
               "label": "Longest Pass",
-              "value": "83"
+              "value": "64"
             },
             {
               "label": "Net Passing Yards",
-              "value": "2,342"
+              "value": "2,522"
             },
             {
               "label": "Net Passing Yards Per Game",
-              "value": "195.2"
+              "value": "194.0"
             },
             {
               "label": "Passing Attempts",
-              "value": "378"
+              "value": "408"
             },
             {
               "label": "Passing Touchdown %",
-              "value": "3.40"
+              "value": "3.20"
             },
             {
               "label": "Passing Touchdowns",
@@ -1247,75 +1247,75 @@
             },
             {
               "label": "Passer Rating",
-              "value": "89.6"
+              "value": "82.2"
             },
             {
               "label": "Total Sacks",
-              "value": "23"
+              "value": "32"
             },
             {
               "label": "Sack Yards Lost",
-              "value": "158"
+              "value": "220"
             },
             {
               "label": "Yards Per Pass Attempt",
-              "value": "6.6"
+              "value": "6.7"
             },
             {
               "label": "Passing Yards",
-              "value": "2,500"
+              "value": "2,742"
             },
             {
               "label": "Passing Fumbles Lost",
-              "value": "3"
+              "value": "2"
             },
             {
               "label": "Team Games Played",
-              "value": "12"
+              "value": "13"
             },
             {
               "label": "Yards Per Game",
-              "value": "313.8"
+              "value": "315.6"
             },
             {
               "label": "Total Points Per Game",
-              "value": "20.3"
+              "value": "19.5"
             },
             {
               "label": "Total Points",
-              "value": "244"
+              "value": "254"
             },
             {
               "label": "Total Touchdowns",
-              "value": "25"
+              "value": "24"
             },
             {
               "label": "Passing Yards Per Game",
-              "value": "208.3"
+              "value": "210.9"
             },
             {
               "label": "Comp-Att",
-              "value": "250-378"
+              "value": "258-408"
             },
             {
               "label": "Sacks-Yards Lost",
-              "value": "23-158"
+              "value": "32-220"
             },
             {
               "label": "Rushing Attempts",
-              "value": "307"
+              "value": "347"
             },
             {
               "label": "Rushing Yards",
-              "value": "1,266"
+              "value": "1,361"
             },
             {
               "label": "Yards Per Rush Attempt",
-              "value": "4.1"
+              "value": "3.9"
             },
             {
               "label": "Long Rushing",
-              "value": "40"
+              "value": "35"
             },
             {
               "label": "20+ Yard Rushing Plays",
@@ -1323,15 +1323,15 @@
             },
             {
               "label": "Rushing Touchdowns",
-              "value": "11"
+              "value": "9"
             },
             {
               "label": "Rushing Yards Per Game",
-              "value": "105.5"
+              "value": "104.7"
             },
             {
               "label": "Rushing Fumbles",
-              "value": "4"
+              "value": "2"
             },
             {
               "label": "Rushing Fumbles Lost",
@@ -1339,47 +1339,47 @@
             },
             {
               "label": "Rushing 1st downs",
-              "value": "77"
+              "value": "71"
             },
             {
               "label": "Team Games Played",
-              "value": "12"
+              "value": "13"
             },
             {
               "label": "Total Yards",
-              "value": "3,766"
+              "value": "4,103"
             },
             {
               "label": "Total Offensive Plays",
-              "value": "708"
+              "value": "787"
             },
             {
               "label": "Total Points Per Game",
-              "value": "20.3"
+              "value": "19.5"
             },
             {
               "label": "Total Points",
-              "value": "244"
+              "value": "254"
             },
             {
               "label": "Total Touchdowns",
-              "value": "25"
+              "value": "24"
             },
             {
               "label": "Receptions",
-              "value": "250"
+              "value": "258"
             },
             {
               "label": "Receiving Targets",
-              "value": "360"
+              "value": "388"
             },
             {
               "label": "Receiving Yards",
-              "value": "2,500"
+              "value": "2,742"
             },
             {
               "label": "Receiving Yards",
-              "value": "2,500"
+              "value": "2,742"
             },
             {
               "label": "Receiving Touchdowns",
@@ -1387,63 +1387,63 @@
             },
             {
               "label": "Long Reception",
-              "value": "83"
+              "value": "64"
             },
             {
               "label": "20+ Yard Receiving Plays",
-              "value": "27"
+              "value": "36"
             },
             {
               "label": "Receiving Yards Per Game",
-              "value": "208.3"
+              "value": "210.9"
             },
             {
               "label": "Receiving Fumbles",
-              "value": "5"
+              "value": "4"
             },
             {
               "label": "Receiving Fumbles Lost",
-              "value": "3"
+              "value": "2"
             },
             {
               "label": "Receiving Yards After Catch",
-              "value": "1269"
+              "value": "1320"
             },
             {
               "label": "Receiving First Downs",
-              "value": "113"
+              "value": "134"
             },
             {
               "label": "Team Games Played",
-              "value": "12"
+              "value": "13"
             },
             {
               "label": "Yards Per Reception",
-              "value": "10.0"
+              "value": "10.6"
             },
             {
               "label": "Total Points Per Game",
-              "value": "20.3"
+              "value": "19.5"
             },
             {
               "label": "Total Points",
-              "value": "244"
+              "value": "254"
             },
             {
               "label": "Total Touchdowns",
-              "value": "25"
+              "value": "24"
             },
             {
               "label": "Total 1st downs",
-              "value": "210"
+              "value": "225"
             },
             {
               "label": "Rushing 1st downs",
-              "value": "77"
+              "value": "71"
             },
             {
               "label": "Passing 1st downs",
-              "value": "113"
+              "value": "134"
             },
             {
               "label": "1st downs by penalty",
@@ -1451,23 +1451,23 @@
             },
             {
               "label": "Third Down Conversions",
-              "value": "54"
+              "value": "64"
             },
             {
               "label": "Third Down Attempts",
-              "value": "149"
+              "value": "175"
             },
             {
               "label": "3rd down %",
-              "value": "36.24"
+              "value": "36.57"
             },
             {
               "label": "Fourth Down Conversions",
-              "value": "11"
+              "value": "8"
             },
             {
               "label": "First Downs Attempts",
-              "value": "22"
+              "value": "16"
             },
             {
               "label": "4th down %",
@@ -1475,55 +1475,55 @@
             },
             {
               "label": "Total Penalties",
-              "value": "72"
+              "value": "66"
             },
             {
               "label": "Total Penalty Yards",
-              "value": "542"
+              "value": "527"
             },
             {
               "label": "Possession Time Seconds",
-              "value": "19353"
+              "value": "24063"
             },
             {
               "label": "Red Zone Field Goal Percentage",
-              "value": "31.43"
+              "value": "26.47"
             },
             {
               "label": "Red Zone Scoring Percentage",
-              "value": "85.71"
+              "value": "73.53"
             },
             {
               "label": "Red Zone Efficiency Percentage",
-              "value": "67.76"
+              "value": "58.40"
             },
             {
               "label": "Red Zone Touchdown Percentage",
-              "value": "54.29"
+              "value": "47.06"
             },
             {
               "label": "Total Takeaways",
-              "value": "13"
+              "value": "23"
             },
             {
               "label": "Total Giveaways",
-              "value": "14"
+              "value": "16"
             },
             {
               "label": "Turnover Ratio",
-              "value": "-1"
+              "value": "7"
             },
             {
               "label": "Fumbles Lost",
-              "value": "8"
+              "value": "5"
             },
             {
               "label": "3rd down efficiency",
-              "value": "54-149"
+              "value": "64-175"
             },
             {
               "label": "4th down efficiency",
-              "value": "11-22"
+              "value": "8-16"
             }
           ]
         }
@@ -1552,17 +1552,7 @@
         }
       ],
       "leaders": [],
-      "last_game": {
-        "date": "2026-11-28T17:00Z",
-        "opponent": "Ohio State",
-        "opponent_location": "Ohio State",
-        "opponent_id": "194",
-        "home": false,
-        "my_score": "0",
-        "opp_score": "45",
-        "won": false,
-        "channels": "Fox"
-      },
+      "last_game": null,
       "next_games": [],
       "matchup": {},
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/130.png"
@@ -1589,17 +1579,7 @@
         }
       ],
       "leaders": [],
-      "last_game": {
-        "date": "2026-11-28T21:15Z",
-        "opponent": "Rutgers",
-        "opponent_location": "Rutgers",
-        "opponent_id": "164",
-        "home": false,
-        "my_score": "25",
-        "opp_score": "21",
-        "won": true,
-        "channels": "BTN"
-      },
+      "last_game": null,
       "next_games": [],
       "matchup": {},
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/127.png"
