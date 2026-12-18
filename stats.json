@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T01:59:59.100411+00:00",
+  "updated": "2026-12-18T09:18:27.598234+00:00",
   "teams": {
     "pistons": {
       "record": "15-11",
@@ -261,7 +261,7 @@
       "matchup": {
         "opponent": {
           "record": "11-16",
-          "standing": "4th in Central Division",
+          "standing": "3rd in Central Division",
           "stats": [
             {
               "label": "Rebounds Per Game",
@@ -453,20 +453,20 @@
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500-dark/det.png"
     },
     "wings": {
-      "record": "11-17",
+      "record": "12-17",
       "standing": "16th in Eastern Conference",
       "stats": [
         {
           "label": "Games Played",
-          "value": "33"
+          "value": "34"
         },
         {
           "label": "Time On Ice",
-          "value": "11838:01"
+          "value": "12194:01"
         },
         {
           "label": "Time On Ice Per Game",
-          "value": "358:43"
+          "value": "358:38"
         },
         {
           "label": "Plus/Minus Rating",
@@ -478,7 +478,7 @@
         },
         {
           "label": "Shifts",
-          "value": "12418"
+          "value": "12794"
         },
         {
           "label": "Losses",
@@ -486,23 +486,23 @@
         },
         {
           "label": "Wins",
-          "value": "11"
+          "value": "12"
         },
         {
           "label": "Goals",
-          "value": "83"
+          "value": "87"
         },
         {
           "label": "Assists",
-          "value": "143"
+          "value": "149"
         },
         {
           "label": "Faceoffs Won",
-          "value": "895"
+          "value": "929"
         },
         {
           "label": "Faceoffs Lost",
-          "value": "947"
+          "value": "975"
         },
         {
           "label": "Game-Winning Goals",
@@ -510,7 +510,7 @@
         },
         {
           "label": "Points",
-          "value": "226"
+          "value": "236"
         },
         {
           "label": "Power Play Goals",
@@ -530,7 +530,7 @@
         },
         {
           "label": "Shots",
-          "value": "939"
+          "value": "962"
         },
         {
           "label": "Shootout Attempts",
@@ -546,31 +546,31 @@
         },
         {
           "label": "Shooting Percentage",
-          "value": "8.8"
+          "value": "9.0"
         },
         {
           "label": "Faceoff Win Percent",
-          "value": "48.6"
+          "value": "48.8"
         },
         {
           "label": "Goals Against Average",
-          "value": "3.09"
+          "value": "3.03"
         },
         {
           "label": "Saves",
-          "value": "728"
+          "value": "751"
         },
         {
           "label": "Save Percentage",
-          "value": ".882"
+          "value": ".885"
         },
         {
           "label": "Goals Against",
-          "value": "102"
+          "value": "103"
         },
         {
           "label": "Shots Against",
-          "value": "830"
+          "value": "854"
         },
         {
           "label": "Overtime Losses",
@@ -590,21 +590,21 @@
         },
         {
           "label": "Penalty Minutes",
-          "value": "245"
+          "value": "249"
         }
       ],
       "leaders": [
         {
           "name": "Lucas Raymond",
-          "line": "32 pts (12G 20A)"
+          "line": "34 pts (13G 21A)"
         },
         {
           "name": "Viktor Arvidsson",
-          "line": "24 pts (10G 14A)"
+          "line": "25 pts (10G 15A)"
         },
         {
           "name": "Alex DeBrincat",
-          "line": "24 pts (11G 13A)"
+          "line": "25 pts (12G 13A)"
         },
         {
           "name": "Moritz Seider",
@@ -616,28 +616,17 @@
         }
       ],
       "last_game": {
-        "date": "2026-12-16T00:30Z",
-        "opponent": "Kings",
-        "opponent_location": "Los Angeles",
-        "opponent_id": "8",
-        "home": true,
-        "my_score": "3",
-        "opp_score": "0",
+        "date": "2026-12-18T00:00Z",
+        "opponent": "Capitals",
+        "opponent_location": "Washington",
+        "opponent_id": "23",
+        "home": false,
+        "my_score": "4",
+        "opp_score": "1",
         "won": true,
-        "channels": "Disney+, ESPN+, Hulu"
+        "channels": "ESPN+, DSN, MNMT"
       },
       "next_games": [
-        {
-          "date": "2026-12-18T00:00Z",
-          "opponent": "Capitals",
-          "opponent_location": "Washington",
-          "opponent_id": "23",
-          "home": false,
-          "my_score": "",
-          "opp_score": "",
-          "won": false,
-          "channels": "ESPN+, DSN, MNMT"
-        },
         {
           "date": "2026-12-19T00:00Z",
           "opponent": "Flyers",
@@ -659,24 +648,35 @@
           "opp_score": "",
           "won": false,
           "channels": "ESPN+, The Spot - MTN, DSN"
+        },
+        {
+          "date": "2026-12-23T00:00Z",
+          "opponent": "Maple Leafs",
+          "opponent_location": "Toronto",
+          "opponent_id": "21",
+          "home": true,
+          "my_score": "",
+          "opp_score": "",
+          "won": false,
+          "channels": "ESPN+, DSN"
         }
       ],
       "matchup": {
         "opponent": {
-          "record": "18-13",
-          "standing": "11th in Eastern Conference",
+          "record": "13-17",
+          "standing": "12th in Eastern Conference",
           "stats": [
             {
               "label": "Games Played",
-              "value": "31"
+              "value": "36"
             },
             {
               "label": "Time On Ice",
-              "value": "10986:12"
+              "value": "12858:03"
             },
             {
               "label": "Time On Ice Per Game",
-              "value": "354:23"
+              "value": "357:10"
             },
             {
               "label": "Plus/Minus Rating",
@@ -688,31 +688,31 @@
             },
             {
               "label": "Shifts",
-              "value": "11076"
+              "value": "13593"
             },
             {
               "label": "Losses",
-              "value": "13"
+              "value": "17"
             },
             {
               "label": "Wins",
-              "value": "18"
+              "value": "13"
             },
             {
               "label": "Goals",
-              "value": "115"
+              "value": "95"
             },
             {
               "label": "Assists",
-              "value": "186"
+              "value": "164"
             },
             {
               "label": "Faceoffs Won",
-              "value": "872"
+              "value": "997"
             },
             {
               "label": "Faceoffs Lost",
-              "value": "905"
+              "value": "988"
             },
             {
               "label": "Game-Winning Goals",
@@ -720,7 +720,7 @@
             },
             {
               "label": "Points",
-              "value": "301"
+              "value": "259"
             },
             {
               "label": "Power Play Goals",
@@ -728,79 +728,79 @@
             },
             {
               "label": "Power Play Assists",
-              "value": "41"
+              "value": "43"
             },
             {
               "label": "Short Handed Goals",
-              "value": "4"
+              "value": "2"
             },
             {
               "label": "Short Handed Assists",
-              "value": "0"
+              "value": "1"
             },
             {
               "label": "Shots",
-              "value": "895"
+              "value": "905"
             },
             {
               "label": "Shootout Attempts",
-              "value": "0"
+              "value": "13"
             },
             {
               "label": "Shootout Goals",
-              "value": "0"
+              "value": "3"
             },
             {
               "label": "Shootout Shot Percentage",
-              "value": "0.0"
+              "value": "23.1"
             },
             {
               "label": "Shooting Percentage",
-              "value": "12.8"
+              "value": "10.5"
             },
             {
               "label": "Faceoff Win Percent",
-              "value": "49.1"
+              "value": "50.2"
             },
             {
               "label": "Goals Against Average",
-              "value": "3.32"
+              "value": "3.19"
             },
             {
               "label": "Saves",
-              "value": "694"
+              "value": "868"
             },
             {
               "label": "Save Percentage",
-              "value": ".882"
+              "value": ".888"
             },
             {
               "label": "Goals Against",
-              "value": "103"
+              "value": "115"
             },
             {
               "label": "Shots Against",
-              "value": "797"
+              "value": "983"
             },
             {
               "label": "Overtime Losses",
-              "value": "0"
+              "value": "6"
             },
             {
               "label": "Shootout Saves",
-              "value": "0"
+              "value": "10"
             },
             {
               "label": "Shootout Shots Against",
-              "value": "0"
+              "value": "13"
             },
             {
               "label": "Shootout Save Percentage",
-              "value": ".000"
+              "value": ".769"
             },
             {
               "label": "Penalty Minutes",
-              "value": "291"
+              "value": "305"
             }
           ]
         }
