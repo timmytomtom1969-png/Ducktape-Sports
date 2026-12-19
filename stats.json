@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T19:35:57.522527+00:00",
+  "updated": "2026-12-19T01:56:52.315549+00:00",
   "teams": {
     "pistons": {
       "record": "15-11",
@@ -230,10 +230,10 @@
           "opponent_location": "Cleveland",
           "opponent_id": "5",
           "home": true,
-          "my_score": "",
-          "opp_score": "",
+          "my_score": "60",
+          "opp_score": "53",
           "won": false,
-          "channels": ""
+          "channels": "NBA League Pass"
         },
         {
           "date": "2026-12-21T01:00Z",
@@ -244,7 +244,7 @@
           "my_score": "",
           "opp_score": "",
           "won": false,
-          "channels": ""
+          "channels": "NBA League Pass"
         },
         {
           "date": "2026-12-23T01:00Z",
@@ -633,8 +633,8 @@
           "opponent_location": "Philadelphia",
           "opponent_id": "15",
           "home": false,
-          "my_score": "",
-          "opp_score": "",
+          "my_score": "2",
+          "opp_score": "3",
           "won": false,
           "channels": "ESPN+, NBC Sports Phil, DSN"
         },
