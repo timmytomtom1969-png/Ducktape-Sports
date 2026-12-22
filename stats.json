@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T03:43:56.971834+00:00",
+  "updated": "2026-12-22T17:51:23.244157+00:00",
   "teams": {
     "pistons": {
       "record": "16-12",
@@ -7,7 +7,7 @@
       "stats": [
         {
           "label": "Rebounds Per Game",
-          "value": "40.9"
+          "value": "41.0"
         },
         {
           "label": "Assist To Turnover Ratio",
@@ -35,11 +35,11 @@
         },
         {
           "label": "Rebounds",
-          "value": "1146"
+          "value": "1147"
         },
         {
           "label": "Rebounds",
-          "value": "1146"
+          "value": "1147"
         },
         {
           "label": "Free Throw Percentage",
@@ -179,7 +179,7 @@
         },
         {
           "label": "Defensive Rebounds",
-          "value": "839"
+          "value": "840"
         },
         {
           "label": "Steals",
@@ -261,7 +261,7 @@
       "matchup": {
         "opponent": {
           "record": "15-13",
-          "standing": "8th in Western Conference Division",
+          "standing": "9th in Western Conference Division",
           "stats": [
             {
               "label": "Rebounds Per Game",
@@ -668,15 +668,15 @@
           "stats": [
             {
               "label": "Games Played",
-              "value": "37"
+              "value": "38"
             },
             {
               "label": "Time On Ice",
-              "value": "13224:34"
+              "value": "13580:34"
             },
             {
               "label": "Time On Ice Per Game",
-              "value": "357:25"
+              "value": "357:23"
             },
             {
               "label": "Plus/Minus Rating",
@@ -688,11 +688,11 @@
             },
             {
               "label": "Shifts",
-              "value": "13763"
+              "value": "14121"
             },
             {
               "label": "Losses",
-              "value": "19"
+              "value": "20"
             },
             {
               "label": "Wins",
@@ -708,11 +708,11 @@
             },
             {
               "label": "Faceoffs Won",
-              "value": "1107"
+              "value": "1135"
             },
             {
               "label": "Faceoffs Lost",
-              "value": "950"
+              "value": "965"
             },
             {
               "label": "Game-Winning Goals",
@@ -740,7 +740,7 @@
             },
             {
               "label": "Shots",
-              "value": "993"
+              "value": "1017"
             },
             {
               "label": "Shootout Attempts",
@@ -756,19 +756,19 @@
             },
             {
               "label": "Shooting Percentage",
-              "value": "10.6"
+              "value": "10.3"
             },
             {
               "label": "Faceoff Win Percent",
-              "value": "53.8"
+              "value": "54.0"
             },
             {
               "label": "Goals Against Average",
-              "value": "3.30"
+              "value": "3.29"
             },
             {
               "label": "Saves",
-              "value": "966"
+              "value": "997"
             },
             {
               "label": "Save Percentage",
@@ -776,11 +776,11 @@
             },
             {
               "label": "Goals Against",
-              "value": "122"
+              "value": "125"
             },
             {
               "label": "Shots Against",
-              "value": "1088"
+              "value": "1122"
             },
             {
               "label": "Overtime Losses",
@@ -800,7 +800,7 @@
             },
             {
               "label": "Penalty Minutes",
-              "value": "323"
+              "value": "327"
             }
           ]
         }
