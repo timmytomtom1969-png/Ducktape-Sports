@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-23T20:29:50.774077+00:00",
+  "updated": "2026-12-24T03:03:23.698844+00:00",
   "teams": {
     "pistons": {
-      "record": "17-12",
+      "record": "17-13",
       "standing": "1st in Central Division",
       "stats": [
         {
@@ -213,28 +213,17 @@
         }
       ],
       "last_game": {
-        "date": "2026-12-23T01:00Z",
-        "opponent": "Thunder",
-        "opponent_location": "Oklahoma City",
-        "opponent_id": "25",
+        "date": "2026-12-24T00:00Z",
+        "opponent": "Hawks",
+        "opponent_location": "Atlanta",
+        "opponent_id": "1",
         "home": false,
-        "my_score": "127",
-        "opp_score": "117",
-        "won": true,
-        "channels": "NBC, KSBI, Thunder App"
+        "my_score": "102",
+        "opp_score": "129",
+        "won": false,
+        "channels": "NBA League Pass"
       },
       "next_games": [
-        {
-          "date": "2026-12-24T00:00Z",
-          "opponent": "Hawks",
-          "opponent_location": "Atlanta",
-          "opponent_id": "1",
-          "home": false,
-          "my_score": "",
-          "opp_score": "",
-          "won": false,
-          "channels": "NBA League Pass"
-        },
         {
           "date": "2026-12-27T01:00Z",
           "opponent": "Bulls",
@@ -256,28 +245,39 @@
           "opp_score": "",
           "won": false,
           "channels": "NBA League Pass, BlazerVision"
+        },
+        {
+          "date": "2026-12-31T00:00Z",
+          "opponent": "Pelicans",
+          "opponent_location": "New Orleans",
+          "opponent_id": "3",
+          "home": true,
+          "my_score": "",
+          "opp_score": "",
+          "won": false,
+          "channels": "NBA League Pass, GCSEN, Pelicans.com"
         }
       ],
       "matchup": {
         "opponent": {
-          "record": "17-11",
-          "standing": "4th in Eastern Conference Division",
+          "record": "13-17",
+          "standing": "3rd in Central Division",
           "stats": [
             {
               "label": "Rebounds Per Game",
-              "value": "45.1"
+              "value": "42.6"
             },
             {
               "label": "Assist To Turnover Ratio",
-              "value": "2.0"
+              "value": "1.8"
             },
             {
               "label": "Fouls Per Game",
-              "value": "20.7"
+              "value": "22.3"
             },
             {
               "label": "Games Played",
-              "value": "28"
+              "value": "29"
             },
             {
               "label": "Games Started",
@@ -293,27 +293,27 @@
             },
             {
               "label": "Rebounds",
-              "value": "1262"
+              "value": "1234"
             },
             {
               "label": "Rebounds",
-              "value": "1262"
+              "value": "1234"
             },
             {
               "label": "Free Throw Percentage",
-              "value": "78.4"
+              "value": "78.8"
             },
             {
               "label": "3-Point Field Goal Percentage",
-              "value": "33.1"
+              "value": "35.2"
             },
             {
               "label": "Average Field Goals Made",
-              "value": "41.6"
+              "value": "40.9"
             },
             {
               "label": "Average Field Goals Attempted",
-              "value": "93.3"
+              "value": "88.7"
             },
             {
               "label": "Average 3-Point Field Goals Made",
@@ -321,131 +321,131 @@
             },
             {
               "label": "Average 3-Point Field Goals Attempted",
-              "value": "42.6"
+              "value": "40.2"
             },
             {
               "label": "Average Free Throws Made",
-              "value": "16.3"
+              "value": "18.9"
             },
             {
               "label": "Average Free Throws Attempted",
-              "value": "20.8"
+              "value": "24.0"
             },
             {
               "label": "Points Per Game",
-              "value": "113.7"
+              "value": "114.9"
             },
             {
               "label": "Offensive Rebounds Per Game",
-              "value": "13.5"
+              "value": "11.6"
             },
             {
               "label": "Assists Per Game",
-              "value": "29.2"
+              "value": "28.1"
             },
             {
               "label": "Turnovers Per Game",
-              "value": "14.4"
+              "value": "15.3"
             },
             {
               "label": "2-Point Field Goal Percentage",
-              "value": "54.3"
+              "value": "55.3"
             },
             {
               "label": "Scoring Efficiency",
-              "value": "1.219"
+              "value": "1.296"
             },
             {
               "label": "Shooting Efficiency",
-              "value": "0.52"
+              "value": "0.54"
             },
             {
               "label": "Field Goal Percentage",
-              "value": "44.6"
+              "value": "46.2"
             },
             {
               "label": "2-Point Field Goals Made",
-              "value": "771.0"
+              "value": "777.0"
             },
             {
               "label": "2-Point Field Goals Attempted",
-              "value": "1420.0"
+              "value": "1406.0"
             },
             {
               "label": "Points",
-              "value": "3184"
+              "value": "3333"
             },
             {
               "label": "Offensive Rebounds",
-              "value": "378"
+              "value": "335"
             },
             {
               "label": "Assists",
-              "value": "818"
+              "value": "814"
             },
             {
               "label": "Turnovers",
-              "value": "403"
+              "value": "444"
             },
             {
               "label": "Field Goals Made",
-              "value": "1166"
+              "value": "1187"
             },
             {
               "label": "Field Goals Attempted",
-              "value": "2613"
+              "value": "2572"
             },
             {
               "label": "Free Throws Made",
-              "value": "457"
+              "value": "549"
             },
             {
               "label": "Free Throws Attempted",
-              "value": "583"
+              "value": "697"
             },
             {
               "label": "3-Point Field Goals Made",
-              "value": "395"
+              "value": "410"
             },
             {
               "label": "3-Point Field Goals Attempted",
-              "value": "1193"
+              "value": "1166"
             },
             {
               "label": "3-Point Field Goal Percentage",
-              "value": "33.1"
+              "value": "35.2"
             },
             {
               "label": "2-Point Field Goals Made per Game",
-              "value": "27.5"
+              "value": "26.8"
             },
             {
               "label": "2-Point Field Goals Attempted per Game",
-              "value": "50.7"
+              "value": "48.5"
             },
             {
               "label": "Defensive Rebounds Per Game",
-              "value": "31.6"
+              "value": "31.0"
             },
             {
               "label": "Blocks Per Game",
-              "value": "3.8"
+              "value": "5.4"
             },
             {
               "label": "Steals Per Game",
-              "value": "9.6"
+              "value": "8.0"
             },
             {
               "label": "Defensive Rebounds",
-              "value": "884"
+              "value": "899"
             },
             {
               "label": "Steals",
-              "value": "269"
+              "value": "233"
             },
             {
               "label": "Blocks",
-              "value": "106"
+              "value": "157"
             }
           ]
         }
