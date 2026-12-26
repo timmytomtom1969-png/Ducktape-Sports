@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T02:49:40.403729+00:00",
+  "updated": "2026-12-26T09:36:02.844309+00:00",
   "teams": {
     "pistons": {
       "record": "17-13",
@@ -1089,7 +1089,7 @@
         },
         {
           "label": "Possession Time Seconds",
-          "value": "25975"
+          "value": "25972"
         },
         {
           "label": "Red Zone Field Goal Percentage",
@@ -1483,7 +1483,7 @@
             },
             {
               "label": "Possession Time Seconds",
-              "value": "26924"
+              "value": "26840"
             },
             {
               "label": "Red Zone Field Goal Percentage",
