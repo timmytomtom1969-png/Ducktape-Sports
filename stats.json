@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T09:57:48.708277+00:00",
+  "updated": "2026-12-27T17:17:06.359506+00:00",
   "teams": {
     "pistons": {
       "record": "18-13",
@@ -7,7 +7,7 @@
       "stats": [
         {
           "label": "Rebounds Per Game",
-          "value": "40.5"
+          "value": "40.3"
         },
         {
           "label": "Assist To Turnover Ratio",
@@ -15,11 +15,11 @@
         },
         {
           "label": "Fouls Per Game",
-          "value": "21.9"
+          "value": "22.2"
         },
         {
           "label": "Games Played",
-          "value": "30"
+          "value": "31"
         },
         {
           "label": "Games Started",
@@ -35,15 +35,15 @@
         },
         {
           "label": "Rebounds",
-          "value": "1216"
+          "value": "1248"
         },
         {
           "label": "Rebounds",
-          "value": "1216"
+          "value": "1248"
         },
         {
           "label": "Free Throw Percentage",
-          "value": "78.0"
+          "value": "77.8"
         },
         {
           "label": "3-Point Field Goal Percentage",
@@ -59,11 +59,11 @@
         },
         {
           "label": "Average 3-Point Field Goals Made",
-          "value": "13.6"
+          "value": "13.5"
         },
         {
           "label": "Average 3-Point Field Goals Attempted",
-          "value": "36.8"
+          "value": "36.7"
         },
         {
           "label": "Average Free Throws Made",
@@ -75,27 +75,27 @@
         },
         {
           "label": "Points Per Game",
-          "value": "111.3"
+          "value": "111.4"
         },
         {
           "label": "Offensive Rebounds Per Game",
-          "value": "11.0"
+          "value": "10.9"
         },
         {
           "label": "Assists Per Game",
-          "value": "27.9"
+          "value": "28.0"
         },
         {
           "label": "Turnovers Per Game",
-          "value": "13.4"
+          "value": "13.2"
         },
         {
           "label": "2-Point Field Goal Percentage",
-          "value": "53.6"
+          "value": "53.7"
         },
         {
           "label": "Scoring Efficiency",
-          "value": "1.293"
+          "value": "1.294"
         },
         {
           "label": "Shooting Efficiency",
@@ -103,55 +103,55 @@
         },
         {
           "label": "Field Goal Percentage",
-          "value": "46.4"
+          "value": "46.5"
         },
         {
           "label": "2-Point Field Goals Made",
-          "value": "792.0"
+          "value": "821.0"
         },
         {
           "label": "2-Point Field Goals Attempted",
-          "value": "1478.0"
+          "value": "1530.0"
         },
         {
           "label": "Points",
-          "value": "3338"
+          "value": "3453"
         },
         {
           "label": "Offensive Rebounds",
-          "value": "331"
+          "value": "337"
         },
         {
           "label": "Assists",
-          "value": "838"
+          "value": "868"
         },
         {
           "label": "Turnovers",
-          "value": "403"
+          "value": "409"
         },
         {
           "label": "Field Goals Made",
-          "value": "1199"
+          "value": "1241"
         },
         {
           "label": "Field Goals Attempted",
-          "value": "2582"
+          "value": "2669"
         },
         {
           "label": "Free Throws Made",
-          "value": "533"
+          "value": "551"
         },
         {
           "label": "Free Throws Attempted",
-          "value": "683"
+          "value": "708"
         },
         {
           "label": "3-Point Field Goals Made",
-          "value": "407"
+          "value": "420"
         },
         {
           "label": "3-Point Field Goals Attempted",
-          "value": "1104"
+          "value": "1139"
         },
         {
           "label": "3-Point Field Goal Percentage",
@@ -159,15 +159,15 @@
         },
         {
           "label": "2-Point Field Goals Made per Game",
-          "value": "26.4"
+          "value": "26.5"
         },
         {
           "label": "2-Point Field Goals Attempted per Game",
-          "value": "49.3"
+          "value": "49.4"
         },
         {
           "label": "Defensive Rebounds Per Game",
-          "value": "29.5"
+          "value": "29.4"
         },
         {
           "label": "Blocks Per Game",
@@ -179,21 +179,21 @@
         },
         {
           "label": "Defensive Rebounds",
-          "value": "885"
+          "value": "911"
         },
         {
           "label": "Steals",
-          "value": "278"
+          "value": "287"
         },
         {
           "label": "Blocks",
-          "value": "161"
+          "value": "166"
         }
       ],
       "leaders": [
         {
           "name": "Duncan Robinson",
-          "line": "15.3 Points Per Game"
+          "line": "15.4 Points Per Game"
         },
         {
           "name": "Ausar Thompson",
@@ -201,15 +201,15 @@
         },
         {
           "name": "Ausar Thompson",
-          "line": "8.4 Rebounds Per Game"
+          "line": "8.3 Rebounds Per Game"
         },
         {
           "name": "Ausar Thompson",
-          "line": "6.1 Defensive Rebounds Per Game"
+          "line": "5.9 Defensive Rebounds Per Game"
         },
         {
           "name": "Paul Reed",
-          "line": "2.8 Offensive Rebounds Per Game"
+          "line": "2.7 Offensive Rebounds Per Game"
         }
       ],
       "last_game": {
@@ -265,7 +265,7 @@
           "stats": [
             {
               "label": "Rebounds Per Game",
-              "value": "46.4"
+              "value": "46.8"
             },
             {
               "label": "Assist To Turnover Ratio",
@@ -277,7 +277,7 @@
             },
             {
               "label": "Games Played",
-              "value": "30"
+              "value": "31"
             },
             {
               "label": "Games Started",
@@ -293,43 +293,43 @@
             },
             {
               "label": "Rebounds",
-              "value": "1393"
+              "value": "1450"
             },
             {
               "label": "Rebounds",
-              "value": "1393"
+              "value": "1450"
             },
             {
               "label": "Free Throw Percentage",
-              "value": "76.1"
+              "value": "76.2"
             },
             {
               "label": "3-Point Field Goal Percentage",
-              "value": "34.1"
+              "value": "33.9"
             },
             {
               "label": "Average Field Goals Made",
-              "value": "39.0"
+              "value": "39.1"
             },
             {
               "label": "Average Field Goals Attempted",
-              "value": "88.2"
+              "value": "88.8"
             },
             {
               "label": "Average 3-Point Field Goals Made",
-              "value": "15.1"
+              "value": "14.9"
             },
             {
               "label": "Average 3-Point Field Goals Attempted",
-              "value": "44.2"
+              "value": "44.1"
             },
             {
               "label": "Average Free Throws Made",
-              "value": "19.8"
+              "value": "19.7"
             },
             {
               "label": "Average Free Throws Attempted",
-              "value": "26.0"
+              "value": "25.9"
             },
             {
               "label": "Points Per Game",
@@ -337,7 +337,7 @@
             },
             {
               "label": "Offensive Rebounds Per Game",
-              "value": "13.1"
+              "value": "13.5"
             },
             {
               "label": "Assists Per Game",
@@ -349,79 +349,79 @@
             },
             {
               "label": "2-Point Field Goal Percentage",
-              "value": "54.3"
+              "value": "54.0"
             },
             {
               "label": "Scoring Efficiency",
-              "value": "1.279"
+              "value": "1.271"
             },
             {
               "label": "Shooting Efficiency",
-              "value": "0.53"
+              "value": "0.52"
             },
             {
               "label": "Field Goal Percentage",
-              "value": "44.2"
+              "value": "44.0"
             },
             {
               "label": "2-Point Field Goals Made",
-              "value": "717.0"
+              "value": "749.0"
             },
             {
               "label": "2-Point Field Goals Attempted",
-              "value": "1320.0"
+              "value": "1387.0"
             },
             {
               "label": "Points",
-              "value": "3386"
+              "value": "3499"
             },
             {
               "label": "Offensive Rebounds",
-              "value": "394"
+              "value": "417"
             },
             {
               "label": "Assists",
-              "value": "748"
+              "value": "771"
             },
             {
               "label": "Turnovers",
-              "value": "470"
+              "value": "487"
             },
             {
               "label": "Field Goals Made",
-              "value": "1170"
+              "value": "1212"
             },
             {
               "label": "Field Goals Attempted",
-              "value": "2647"
+              "value": "2754"
             },
             {
               "label": "Free Throws Made",
-              "value": "593"
+              "value": "612"
             },
             {
               "label": "Free Throws Attempted",
-              "value": "779"
+              "value": "803"
             },
             {
               "label": "3-Point Field Goals Made",
-              "value": "453"
+              "value": "463"
             },
             {
               "label": "3-Point Field Goals Attempted",
-              "value": "1327"
+              "value": "1367"
             },
             {
               "label": "3-Point Field Goal Percentage",
-              "value": "34.1"
+              "value": "33.9"
             },
             {
               "label": "2-Point Field Goals Made per Game",
-              "value": "23.9"
+              "value": "24.2"
             },
             {
               "label": "2-Point Field Goals Attempted per Game",
-              "value": "44.0"
+              "value": "44.7"
             },
             {
               "label": "Defensive Rebounds Per Game",
@@ -433,19 +433,19 @@
             },
             {
               "label": "Steals Per Game",
-              "value": "7.2"
+              "value": "7.4"
             },
             {
               "label": "Defensive Rebounds",
-              "value": "999"
+              "value": "1033"
             },
             {
               "label": "Steals",
-              "value": "215"
+              "value": "229"
             },
             {
               "label": "Blocks",
-              "value": "162"
+              "value": "168"
             }
           ]
         }
