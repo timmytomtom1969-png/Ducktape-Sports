@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T19:19:41.163813+00:00",
+  "updated": "2026-12-27T02:22:05.767747+00:00",
   "teams": {
     "pistons": {
       "record": "17-13",
@@ -230,8 +230,8 @@
           "opponent_location": "Chicago",
           "opponent_id": "4",
           "home": false,
-          "my_score": "",
-          "opp_score": "",
+          "my_score": "63",
+          "opp_score": "58",
           "won": false,
           "channels": "NBA League Pass"
         },
@@ -261,7 +261,7 @@
       "matchup": {
         "opponent": {
           "record": "13-17",
-          "standing": "3rd in Central Division",
+          "standing": "4th in Central Division",
           "stats": [
             {
               "label": "Rebounds Per Game",
@@ -1532,7 +1532,7 @@
     },
     "michigan": {
       "record": "6-6",
-      "standing": "12th in Big Ten",
+      "standing": "13th in Big Ten",
       "stats": [
         {
           "label": "totalYards",
