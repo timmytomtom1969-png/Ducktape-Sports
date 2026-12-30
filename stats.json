@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T03:20:27.324140+00:00",
+  "updated": "2026-12-30T18:17:54.768426+00:00",
   "teams": {
     "pistons": {
       "record": "19-13",
@@ -458,15 +458,15 @@
       "stats": [
         {
           "label": "Games Played",
-          "value": "39"
+          "value": "40"
         },
         {
           "label": "Time On Ice",
-          "value": "13958:08"
+          "value": "14309:11"
         },
         {
           "label": "Time On Ice Per Game",
-          "value": "357:54"
+          "value": "357:43"
         },
         {
           "label": "Plus/Minus Rating",
@@ -478,11 +478,11 @@
         },
         {
           "label": "Shifts",
-          "value": "14601"
+          "value": "14959"
         },
         {
           "label": "Losses",
-          "value": "19"
+          "value": "20"
         },
         {
           "label": "Wins",
@@ -490,19 +490,19 @@
         },
         {
           "label": "Goals",
-          "value": "106"
+          "value": "110"
         },
         {
           "label": "Assists",
-          "value": "181"
+          "value": "187"
         },
         {
           "label": "Faceoffs Won",
-          "value": "1067"
+          "value": "1105"
         },
         {
           "label": "Faceoffs Lost",
-          "value": "1118"
+          "value": "1152"
         },
         {
           "label": "Game-Winning Goals",
@@ -510,7 +510,7 @@
         },
         {
           "label": "Points",
-          "value": "287"
+          "value": "297"
         },
         {
           "label": "Power Play Goals",
@@ -530,7 +530,7 @@
         },
         {
           "label": "Shots",
-          "value": "1095"
+          "value": "1121"
         },
         {
           "label": "Shootout Attempts",
@@ -546,31 +546,31 @@
         },
         {
           "label": "Shooting Percentage",
-          "value": "9.7"
+          "value": "9.8"
         },
         {
           "label": "Faceoff Win Percent",
-          "value": "48.8"
+          "value": "49.0"
         },
         {
           "label": "Goals Against Average",
-          "value": "3.00"
+          "value": "3.05"
         },
         {
           "label": "Saves",
-          "value": "873"
+          "value": "894"
         },
         {
           "label": "Save Percentage",
-          "value": ".887"
+          "value": ".885"
         },
         {
           "label": "Goals Against",
-          "value": "117"
+          "value": "122"
         },
         {
           "label": "Shots Against",
-          "value": "990"
+          "value": "1016"
         },
         {
           "label": "Overtime Losses",
@@ -590,7 +590,7 @@
         },
         {
           "label": "Penalty Minutes",
-          "value": "294"
+          "value": "304"
         }
       ],
       "leaders": [
@@ -668,15 +668,15 @@
           "stats": [
             {
               "label": "Games Played",
-              "value": "38"
+              "value": "39"
             },
             {
               "label": "Time On Ice",
-              "value": "13542:36"
+              "value": "13898:36"
             },
             {
               "label": "Time On Ice Per Game",
-              "value": "356:23"
+              "value": "356:22"
             },
             {
               "label": "Plus/Minus Rating",
@@ -688,7 +688,7 @@
             },
             {
               "label": "Shifts",
-              "value": "13612"
+              "value": "13970"
             },
             {
               "label": "Losses",
@@ -696,23 +696,23 @@
             },
             {
               "label": "Wins",
-              "value": "29"
+              "value": "30"
             },
             {
               "label": "Goals",
-              "value": "157"
+              "value": "164"
             },
             {
               "label": "Assists",
-              "value": "260"
+              "value": "271"
             },
             {
               "label": "Faceoffs Won",
-              "value": "1141"
+              "value": "1164"
             },
             {
               "label": "Faceoffs Lost",
-              "value": "1143"
+              "value": "1174"
             },
             {
               "label": "Game-Winning Goals",
@@ -720,7 +720,7 @@
             },
             {
               "label": "Points",
-              "value": "417"
+              "value": "435"
             },
             {
               "label": "Power Play Goals",
@@ -732,7 +732,7 @@
             },
             {
               "label": "Short Handed Goals",
-              "value": "5"
+              "value": "6"
             },
             {
               "label": "Short Handed Assists",
@@ -740,7 +740,7 @@
             },
             {
               "label": "Shots",
-              "value": "1284"
+              "value": "1316"
             },
             {
               "label": "Shootout Attempts",
@@ -756,31 +756,31 @@
             },
             {
               "label": "Shooting Percentage",
-              "value": "12.2"
+              "value": "12.5"
             },
             {
               "label": "Faceoff Win Percent",
-              "value": "50.0"
+              "value": "49.8"
             },
             {
               "label": "Goals Against Average",
-              "value": "2.11"
+              "value": "2.15"
             },
             {
               "label": "Saves",
-              "value": "781"
+              "value": "798"
             },
             {
               "label": "Save Percentage",
-              "value": ".909"
+              "value": ".907"
             },
             {
               "label": "Goals Against",
-              "value": "80"
+              "value": "84"
             },
             {
               "label": "Shots Against",
-              "value": "861"
+              "value": "882"
             },
             {
               "label": "Overtime Losses",
@@ -800,7 +800,7 @@
             },
             {
               "label": "Penalty Minutes",
-              "value": "321"
+              "value": "325"
             }
           ]
         }
