@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T21:15:48.871995+00:00",
+  "updated": "2027-01-01T03:38:35.133828+00:00",
   "teams": {
     "pistons": {
       "record": "20-13",
@@ -260,7 +260,7 @@
       ],
       "matchup": {
         "opponent": {
-          "record": "17-15",
+          "record": "18-15",
           "standing": "6th in Eastern Conference Division",
           "stats": [
             {
@@ -453,7 +453,7 @@
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500-dark/det.png"
     },
     "wings": {
-      "record": "15-20",
+      "record": "15-21",
       "standing": "14th in Eastern Conference",
       "stats": [
         {
@@ -596,7 +596,7 @@
       "leaders": [
         {
           "name": "Lucas Raymond",
-          "line": "40 pts (16G 24A)"
+          "line": "41 pts (16G 25A)"
         },
         {
           "name": "Alex DeBrincat",
@@ -608,7 +608,7 @@
         },
         {
           "name": "Moritz Seider",
-          "line": "24 pts (1G 23A)"
+          "line": "25 pts (2G 23A)"
         },
         {
           "name": "John Gibson",
@@ -616,28 +616,17 @@
         }
       ],
       "last_game": {
-        "date": "2026-12-30T00:00Z",
-        "opponent": "Rangers",
-        "opponent_location": "New York",
-        "opponent_id": "13",
-        "home": false,
-        "my_score": "4",
+        "date": "2026-12-31T19:00Z",
+        "opponent": "Hurricanes",
+        "opponent_location": "Carolina",
+        "opponent_id": "7",
+        "home": true,
+        "my_score": "3",
         "opp_score": "5",
         "won": false,
-        "channels": "ESPN+, MSG, DSN"
+        "channels": "ESPN+, CARNHL, DSN"
       },
       "next_games": [
-        {
-          "date": "2026-12-31T19:00Z",
-          "opponent": "Hurricanes",
-          "opponent_location": "Carolina",
-          "opponent_id": "7",
-          "home": true,
-          "my_score": "",
-          "opp_score": "",
-          "won": false,
-          "channels": "ESPN+, CARNHL, DSN"
-        },
         {
           "date": "2027-01-02T20:30Z",
           "opponent": "Oilers",
@@ -659,24 +648,35 @@
           "opp_score": "",
           "won": false,
           "channels": "ESPN+, DSN, KDFI"
+        },
+        {
+          "date": "2027-01-08T00:00Z",
+          "opponent": "Mammoth",
+          "opponent_location": "Utah",
+          "opponent_id": "129764",
+          "home": true,
+          "my_score": "",
+          "opp_score": "",
+          "won": false,
+          "channels": "ESPN+, Utah 16, DSN"
         }
       ],
       "matchup": {
         "opponent": {
-          "record": "30-6",
-          "standing": "1st in Eastern Conference",
+          "record": "29-9",
+          "standing": "1st in Western Conference",
           "stats": [
             {
               "label": "Games Played",
-              "value": "39"
+              "value": "42"
             },
             {
               "label": "Time On Ice",
-              "value": "13898:36"
+              "value": "14998:12"
             },
             {
               "label": "Time On Ice Per Game",
-              "value": "356:22"
+              "value": "357:06"
             },
             {
               "label": "Plus/Minus Rating",
@@ -688,31 +688,31 @@
             },
             {
               "label": "Shifts",
-              "value": "13970"
+              "value": "16937"
             },
             {
               "label": "Losses",
-              "value": "6"
+              "value": "9"
             },
             {
               "label": "Wins",
-              "value": "30"
+              "value": "29"
             },
             {
               "label": "Goals",
-              "value": "164"
+              "value": "149"
             },
             {
               "label": "Assists",
-              "value": "271"
+              "value": "252"
             },
             {
               "label": "Faceoffs Won",
-              "value": "1164"
+              "value": "1149"
             },
             {
               "label": "Faceoffs Lost",
-              "value": "1174"
+              "value": "1169"
             },
             {
               "label": "Game-Winning Goals",
@@ -720,87 +720,87 @@
             },
             {
               "label": "Points",
-              "value": "435"
+              "value": "401"
             },
             {
               "label": "Power Play Goals",
-              "value": "33"
+              "value": "40"
             },
             {
               "label": "Power Play Assists",
-              "value": "63"
+              "value": "77"
             },
             {
               "label": "Short Handed Goals",
-              "value": "6"
-            },
-            {
-              "label": "Short Handed Assists",
               "value": "7"
             },
             {
+              "label": "Short Handed Assists",
+              "value": "4"
+            },
+            {
               "label": "Shots",
-              "value": "1317"
+              "value": "1070"
             },
             {
               "label": "Shootout Attempts",
-              "value": "3"
+              "value": "16"
             },
             {
               "label": "Shootout Goals",
-              "value": "0"
+              "value": "5"
             },
             {
               "label": "Shootout Shot Percentage",
-              "value": "0.0"
+              "value": "31.3"
             },
             {
               "label": "Shooting Percentage",
-              "value": "12.5"
+              "value": "13.9"
             },
             {
               "label": "Faceoff Win Percent",
-              "value": "49.8"
+              "value": "49.6"
             },
             {
               "label": "Goals Against Average",
-              "value": "2.15"
+              "value": "2.62"
             },
             {
               "label": "Saves",
-              "value": "798"
+              "value": "1015"
             },
             {
               "label": "Save Percentage",
-              "value": ".907"
+              "value": ".906"
             },
             {
               "label": "Goals Against",
-              "value": "84"
+              "value": "110"
             },
             {
               "label": "Shots Against",
-              "value": "882"
+              "value": "1125"
             },
             {
               "label": "Overtime Losses",
-              "value": "3"
+              "value": "4"
             },
             {
               "label": "Shootout Saves",
-              "value": "2"
+              "value": "8"
             },
             {
               "label": "Shootout Shots Against",
-              "value": "3"
+              "value": "13"
             },
             {
               "label": "Shootout Save Percentage",
-              "value": ".667"
+              "value": ".615"
             },
             {
               "label": "Penalty Minutes",
-              "value": "325"
+              "value": "402"
             }
           ]
         }
@@ -1132,28 +1132,7 @@
           "value": "14-21"
         }
       ],
-      "leaders": [
-        {
-          "name": "Jared Goff",
-          "line": "336/488, 4015 YDS, 25 TD, 5 INT Passing Leader"
-        },
-        {
-          "name": "Jahmyr Gibbs",
-          "line": "311 CAR, 1564 YDS, 20 TD Rushing Leader"
-        },
-        {
-          "name": "Amon-Ra St. Brown",
-          "line": "101 REC, 1229 YDS, 9 TD Receiving Leader"
-        },
-        {
-          "name": "Jared Goff",
-          "line": "4,015 Passing Yards"
-        },
-        {
-          "name": "Jahmyr Gibbs",
-          "line": "1,564 Rushing Yards"
-        }
-      ],
+      "leaders": [],
       "last_game": {
         "date": "2026-12-29T01:15Z",
         "opponent": "Giants",
@@ -1524,20 +1503,324 @@
       "standing": "14th in Big Ten",
       "stats": [
         {
-          "label": "totalYards",
-          "value": "3406"
+          "label": "Completion Percentage",
+          "value": "57.3"
         },
         {
-          "label": "rushingYards",
-          "value": "1557"
+          "label": "Completions",
+          "value": "161"
         },
         {
-          "label": "turnovers",
+          "label": "Interception Percentage",
+          "value": "3.60"
+        },
+        {
+          "label": "Interceptions",
+          "value": "10"
+        },
+        {
+          "label": "Longest Pass",
+          "value": "49"
+        },
+        {
+          "label": "Net Passing Yards",
+          "value": "1,849"
+        },
+        {
+          "label": "Net Passing Yards Per Game",
+          "value": "154.1"
+        },
+        {
+          "label": "Passing Attempts",
+          "value": "281"
+        },
+        {
+          "label": "Passing Touchdown %",
+          "value": "2.80"
+        },
+        {
+          "label": "Passing Touchdowns",
+          "value": "8"
+        },
+        {
+          "label": "Passer Rating",
+          "value": "114.9"
+        },
+        {
+          "label": "Total Sacks",
+          "value": "29"
+        },
+        {
+          "label": "Sack Yards Lost",
+          "value": "179"
+        },
+        {
+          "label": "Yards Per Pass Attempt",
+          "value": "6.6"
+        },
+        {
+          "label": "Passing Yards",
+          "value": "1,849"
+        },
+        {
+          "label": "Passing Fumbles Lost",
+          "value": "0"
+        },
+        {
+          "label": "Team Games Played",
+          "value": "12"
+        },
+        {
+          "label": "Yards Per Game",
+          "value": "283.8"
+        },
+        {
+          "label": "Total Points Per Game",
+          "value": "16.8"
+        },
+        {
+          "label": "Total Points",
+          "value": "201"
+        },
+        {
+          "label": "Total Touchdowns",
+          "value": "25"
+        },
+        {
+          "label": "Passing Yards Per Game",
+          "value": "154.1"
+        },
+        {
+          "label": "Comp-Att",
+          "value": "161-281"
+        },
+        {
+          "label": "Sacks-Yards Lost",
+          "value": "29-179"
+        },
+        {
+          "label": "Rushing Attempts",
+          "value": "434"
+        },
+        {
+          "label": "Rushing Yards",
+          "value": "1,557"
+        },
+        {
+          "label": "Yards Per Rush Attempt",
+          "value": "3.6"
+        },
+        {
+          "label": "Long Rushing",
+          "value": "70"
+        },
+        {
+          "label": "20+ Yard Rushing Plays",
+          "value": "0"
+        },
+        {
+          "label": "Rushing Touchdowns",
+          "value": "15"
+        },
+        {
+          "label": "Rushing Yards Per Game",
+          "value": "129.8"
+        },
+        {
+          "label": "Rushing Fumbles",
+          "value": "0"
+        },
+        {
+          "label": "Rushing Fumbles Lost",
+          "value": "0"
+        },
+        {
+          "label": "Rushing 1st downs",
+          "value": "81"
+        },
+        {
+          "label": "Team Games Played",
+          "value": "12"
+        },
+        {
+          "label": "Total Yards",
+          "value": "3,406"
+        },
+        {
+          "label": "Total Offensive Plays",
+          "value": "744"
+        },
+        {
+          "label": "Total Points Per Game",
+          "value": "16.8"
+        },
+        {
+          "label": "Total Points",
+          "value": "201"
+        },
+        {
+          "label": "Total Touchdowns",
+          "value": "25"
+        },
+        {
+          "label": "Receptions",
+          "value": "161"
+        },
+        {
+          "label": "Receiving Targets",
+          "value": "0"
+        },
+        {
+          "label": "Receiving Yards",
+          "value": "1,849"
+        },
+        {
+          "label": "Receiving Yards",
+          "value": "1,849"
+        },
+        {
+          "label": "Receiving Touchdowns",
+          "value": "8"
+        },
+        {
+          "label": "Long Reception",
+          "value": "49"
+        },
+        {
+          "label": "20+ Yard Receiving Plays",
+          "value": "0"
+        },
+        {
+          "label": "Receiving Yards Per Game",
+          "value": "154.1"
+        },
+        {
+          "label": "Receiving Fumbles",
+          "value": "0"
+        },
+        {
+          "label": "Receiving Fumbles Lost",
+          "value": "0"
+        },
+        {
+          "label": "Receiving Yards After Catch",
+          "value": "733"
+        },
+        {
+          "label": "Receiving First Downs",
+          "value": "87"
+        },
+        {
+          "label": "Team Games Played",
+          "value": "12"
+        },
+        {
+          "label": "Yards Per Reception",
+          "value": "11.5"
+        },
+        {
+          "label": "Total Points Per Game",
+          "value": "16.8"
+        },
+        {
+          "label": "Total Points",
+          "value": "201"
+        },
+        {
+          "label": "Total Touchdowns",
+          "value": "25"
+        },
+        {
+          "label": "Total 1st downs",
+          "value": "186"
+        },
+        {
+          "label": "Rushing 1st downs",
+          "value": "81"
+        },
+        {
+          "label": "Passing 1st downs",
+          "value": "87"
+        },
+        {
+          "label": "1st downs by penalty",
+          "value": "18"
+        },
+        {
+          "label": "Third Down Conversions",
+          "value": "61"
+        },
+        {
+          "label": "Third Down Attempts",
+          "value": "158"
+        },
+        {
+          "label": "3rd down %",
+          "value": "38.61"
+        },
+        {
+          "label": "Fourth Down Conversions",
+          "value": "8"
+        },
+        {
+          "label": "First Downs Attempts",
+          "value": "17"
+        },
+        {
+          "label": "4th down %",
+          "value": "47.06"
+        },
+        {
+          "label": "Total Penalties",
+          "value": "73"
+        },
+        {
+          "label": "Total Penalty Yards",
+          "value": "658"
+        },
+        {
+          "label": "Possession Time Seconds",
+          "value": "20763"
+        },
+        {
+          "label": "Red Zone Field Goal Percentage",
+          "value": "0.00"
+        },
+        {
+          "label": "Red Zone Scoring Percentage",
+          "value": "0.00"
+        },
+        {
+          "label": "Red Zone Efficiency Percentage",
+          "value": "0.00"
+        },
+        {
+          "label": "Red Zone Touchdown Percentage",
+          "value": "0.00"
+        },
+        {
+          "label": "Total Takeaways",
+          "value": "15"
+        },
+        {
+          "label": "Total Giveaways",
           "value": "21"
         },
         {
-          "label": "sacks",
-          "value": "26"
+          "label": "Turnover Ratio",
+          "value": "-6"
+        },
+        {
+          "label": "Fumbles Lost",
+          "value": "0"
+        },
+        {
+          "label": "3rd down efficiency",
+          "value": "61-158"
+        },
+        {
+          "label": "4th down efficiency",
+          "value": "8-17"
         }
       ],
       "leaders": [],
@@ -1551,20 +1834,324 @@
       "standing": "15th in Big Ten",
       "stats": [
         {
-          "label": "totalYards",
-          "value": "3567"
+          "label": "Completion Percentage",
+          "value": "63.9"
         },
         {
-          "label": "rushingYards",
-          "value": "1318"
+          "label": "Completions",
+          "value": "221"
         },
         {
-          "label": "turnovers",
+          "label": "Interception Percentage",
+          "value": "3.20"
+        },
+        {
+          "label": "Interceptions",
+          "value": "11"
+        },
+        {
+          "label": "Longest Pass",
+          "value": "53"
+        },
+        {
+          "label": "Net Passing Yards",
+          "value": "2,249"
+        },
+        {
+          "label": "Net Passing Yards Per Game",
+          "value": "187.4"
+        },
+        {
+          "label": "Passing Attempts",
+          "value": "346"
+        },
+        {
+          "label": "Passing Touchdown %",
+          "value": "3.50"
+        },
+        {
+          "label": "Passing Touchdowns",
+          "value": "12"
+        },
+        {
+          "label": "Passer Rating",
+          "value": "123.5"
+        },
+        {
+          "label": "Total Sacks",
+          "value": "31"
+        },
+        {
+          "label": "Sack Yards Lost",
+          "value": "210"
+        },
+        {
+          "label": "Yards Per Pass Attempt",
+          "value": "6.5"
+        },
+        {
+          "label": "Passing Yards",
+          "value": "2,249"
+        },
+        {
+          "label": "Passing Fumbles Lost",
+          "value": "0"
+        },
+        {
+          "label": "Team Games Played",
+          "value": "12"
+        },
+        {
+          "label": "Yards Per Game",
+          "value": "297.7"
+        },
+        {
+          "label": "Total Points Per Game",
+          "value": "18.3"
+        },
+        {
+          "label": "Total Points",
+          "value": "220"
+        },
+        {
+          "label": "Total Touchdowns",
+          "value": "24"
+        },
+        {
+          "label": "Passing Yards Per Game",
+          "value": "187.4"
+        },
+        {
+          "label": "Comp-Att",
+          "value": "221-346"
+        },
+        {
+          "label": "Sacks-Yards Lost",
+          "value": "31-210"
+        },
+        {
+          "label": "Rushing Attempts",
+          "value": "437"
+        },
+        {
+          "label": "Rushing Yards",
+          "value": "1,323"
+        },
+        {
+          "label": "Yards Per Rush Attempt",
+          "value": "3.0"
+        },
+        {
+          "label": "Long Rushing",
+          "value": "40"
+        },
+        {
+          "label": "20+ Yard Rushing Plays",
+          "value": "0"
+        },
+        {
+          "label": "Rushing Touchdowns",
+          "value": "12"
+        },
+        {
+          "label": "Rushing Yards Per Game",
+          "value": "110.3"
+        },
+        {
+          "label": "Rushing Fumbles",
+          "value": "0"
+        },
+        {
+          "label": "Rushing Fumbles Lost",
+          "value": "0"
+        },
+        {
+          "label": "Rushing 1st downs",
+          "value": "84"
+        },
+        {
+          "label": "Team Games Played",
+          "value": "12"
+        },
+        {
+          "label": "Total Yards",
+          "value": "3,572"
+        },
+        {
+          "label": "Total Offensive Plays",
+          "value": "814"
+        },
+        {
+          "label": "Total Points Per Game",
+          "value": "18.3"
+        },
+        {
+          "label": "Total Points",
+          "value": "220"
+        },
+        {
+          "label": "Total Touchdowns",
+          "value": "24"
+        },
+        {
+          "label": "Receptions",
+          "value": "221"
+        },
+        {
+          "label": "Receiving Targets",
+          "value": "0"
+        },
+        {
+          "label": "Receiving Yards",
+          "value": "2,249"
+        },
+        {
+          "label": "Receiving Yards",
+          "value": "2,249"
+        },
+        {
+          "label": "Receiving Touchdowns",
+          "value": "12"
+        },
+        {
+          "label": "Long Reception",
+          "value": "53"
+        },
+        {
+          "label": "20+ Yard Receiving Plays",
+          "value": "0"
+        },
+        {
+          "label": "Receiving Yards Per Game",
+          "value": "187.4"
+        },
+        {
+          "label": "Receiving Fumbles",
+          "value": "0"
+        },
+        {
+          "label": "Receiving Fumbles Lost",
+          "value": "0"
+        },
+        {
+          "label": "Receiving Yards After Catch",
+          "value": "1005"
+        },
+        {
+          "label": "Receiving First Downs",
+          "value": "119"
+        },
+        {
+          "label": "Team Games Played",
+          "value": "12"
+        },
+        {
+          "label": "Yards Per Reception",
+          "value": "10.2"
+        },
+        {
+          "label": "Total Points Per Game",
+          "value": "18.3"
+        },
+        {
+          "label": "Total Points",
+          "value": "220"
+        },
+        {
+          "label": "Total Touchdowns",
+          "value": "24"
+        },
+        {
+          "label": "Total 1st downs",
+          "value": "223"
+        },
+        {
+          "label": "Rushing 1st downs",
+          "value": "84"
+        },
+        {
+          "label": "Passing 1st downs",
+          "value": "119"
+        },
+        {
+          "label": "1st downs by penalty",
+          "value": "20"
+        },
+        {
+          "label": "Third Down Conversions",
+          "value": "69"
+        },
+        {
+          "label": "Third Down Attempts",
+          "value": "168"
+        },
+        {
+          "label": "3rd down %",
+          "value": "41.07"
+        },
+        {
+          "label": "Fourth Down Conversions",
+          "value": "16"
+        },
+        {
+          "label": "First Downs Attempts",
+          "value": "28"
+        },
+        {
+          "label": "4th down %",
+          "value": "57.14"
+        },
+        {
+          "label": "Total Penalties",
+          "value": "68"
+        },
+        {
+          "label": "Total Penalty Yards",
+          "value": "614"
+        },
+        {
+          "label": "Possession Time Seconds",
+          "value": "22341"
+        },
+        {
+          "label": "Red Zone Field Goal Percentage",
+          "value": "0.00"
+        },
+        {
+          "label": "Red Zone Scoring Percentage",
+          "value": "0.00"
+        },
+        {
+          "label": "Red Zone Efficiency Percentage",
+          "value": "0.00"
+        },
+        {
+          "label": "Red Zone Touchdown Percentage",
+          "value": "0.00"
+        },
+        {
+          "label": "Total Takeaways",
+          "value": "22"
+        },
+        {
+          "label": "Total Giveaways",
           "value": "18"
         },
         {
-          "label": "sacks",
-          "value": "24"
+          "label": "Turnover Ratio",
+          "value": "4"
+        },
+        {
+          "label": "Fumbles Lost",
+          "value": "0"
+        },
+        {
+          "label": "3rd down efficiency",
+          "value": "69-168"
+        },
+        {
+          "label": "4th down efficiency",
+          "value": "16-28"
         }
       ],
       "leaders": [],
@@ -2290,7 +2877,7 @@
   "report": {
     "pistons": "ESPN team: ok.  ESPN stats: ok.  ESPN games: ok.  ESPN leaders: ok.  Opponent: ok.  Opponent stats: ok",
     "wings": "ESPN team: ok.  ESPN stats: ok.  ESPN games: ok.  NHL leaders: ok.  Opponent: ok.  Opponent stats: ok",
-    "lions": "ESPN team: ok.  ESPN stats: ok.  ESPN games: ok.  ESPN leaders: ok.  Opponent: ok.  Opponent stats: ok",
+    "lions": "ESPN team: ok.  ESPN stats: ok.  ESPN games: ok.  ESPN leaders: failed (HTTP Error 404: Not Found).  Opponent: ok.  Opponent stats: ok",
     "michigan": "ESPN team: ok.  ESPN stats: ok.  ESPN games: ok.  CFBD stats: ok",
     "msu": "ESPN team: ok.  ESPN stats: ok.  ESPN games: ok.  CFBD stats: ok",
     "tigers": "ESPN team: ok.  ESPN stats: ok.  ESPN games: ok.  MLB leaders: ok.  Opponent: ok.  Opponent stats: ok"
@@ -2307,14 +2894,12 @@
       "season2026": {
         "results": 0,
         "errors": {
-          "plan": "Free plans do not have access to this season, try from 2022 to 2024."
+          "plan": "Free plans do not have access to this season, try from 2023 to 2025."
         }
       },
       "season2025": {
-        "results": 0,
-        "errors": {
-          "plan": "Free plans do not have access to this season, try from 2022 to 2024."
-        }
+        "results": 1132,
+        "errors": []
       }
     },
     "nfl": {
@@ -2328,14 +2913,12 @@
       "season2026": {
         "results": 0,
         "errors": {
-          "plan": "Free plans do not have access to this season, try from 2022 to 2024."
+          "plan": "Free plans do not have access to this season, try from 2023 to 2025."
         }
       },
       "season2025": {
-        "results": 0,
-        "errors": {
-          "plan": "Free plans do not have access to this season, try from 2022 to 2024."
-        }
+        "results": 60,
+        "errors": []
       }
     }
   }
